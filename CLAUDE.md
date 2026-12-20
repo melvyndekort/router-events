@@ -24,10 +24,6 @@ FastAPI service that receives and processes DHCP events from RouterOS devices vi
 - Container image: `ghcr.io/melvyndekort/router-events:latest`
 - Runs on homelab Docker via Portainer, exposed on port 13959
 
-## MCP servers
-
-This repo has a project-scoped `mysql` MCP server (`.mcp.json`) against the MariaDB instance this service writes to — see `~/.claude/references/mcp-catalog.md`.
-
 ## Related Repositories
 
 - `~/src/melvyndekort/homelab` — Docker Compose stack that runs this container
